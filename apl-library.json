@@ -3,7 +3,7 @@
  "package": "epubcheck",
  "version": "1.0.0",
  "title": "مكتبة epubcheck للغة APL",
- "description": "مكتبة epubcheck للغة APL. كلمات عربية للغة APL تلف حزمة epubcheck.",
+ "description": "التحقق من صحة ملفات EPUB بأسماء عربية: تشغيل الفحص ووسائط سطر الأوامر.",
  "entry": "epubcheck_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
